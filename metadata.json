@@ -1,0 +1,7 @@
+{
+  "name": "Guía Oficial Semana Santa Zamora 2026",
+  "description": "Aplicación móvil oficial para seguir la tradición, silencio y pasión de la Semana Santa de Zamora, con horarios, mapas de recorridos y agenda oficial.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
